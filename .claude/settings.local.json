@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl:*)",
+      "Bash(ls:*)",
+      "Bash(python -c:*)",
+      "Bash(python chat.py:*)",
+      "Bash(dir:*)",
+      "Bash(python test_cache_canonicalization.py:*)",
+      "Bash(python -m py_compile:*)",
+      "Bash(findstr:*)",
+      "Bash(wc:*)",
+      "Bash(du:*)",
+      "Bash(find:*)",
+      "Bash(taskkill:*)",
+      "Bash(timeout:*)"
+    ]
+  }
+}
